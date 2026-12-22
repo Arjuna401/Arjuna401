@@ -25,6 +25,13 @@ Mindset    : Build. Create. Innovate.
 Email      : arjunapinayungan401@gmail.com
 Status     : Always Improving ⚡
 ```
+<div align="center">
+
+<a href="mailto:arjunapinayungan401@gmail.com">
+<img src="https://img.shields.io/badge/Contact_Me-arjunapinayungan401%40gmail.com-69E0AE?style=for-the-badge&logo=gmail&logoColor=black" />
+</a>
+
+</div>
 
 > I specialize in creating modern, responsive, and visually engaging digital experiences. I enjoy transforming creative ideas into functional interfaces with attention to detail, usability, and performance.
 
