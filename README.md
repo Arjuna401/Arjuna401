@@ -17,11 +17,12 @@
 ┌──(arjuna㉿developer)-[~]
 └─$ whoami
 
-Name       : Arjuna
+Name       : Arjuna Putra Raspati Pinayungan
 Username   : Arjuna401
 Role       : Expert Front-End Developer
 Focus      : Web Development & UI/UX
 Mindset    : Build. Create. Innovate.
+Email      : arjunapinayungan401@gmail.com
 Status     : Always Improving ⚡
 ```
 
