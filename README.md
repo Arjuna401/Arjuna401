@@ -100,6 +100,7 @@ $ ls ~/projects
 | Project | Description | Stack | Repository |
 |---|---|---|---|
 | 🧠 **Stroke Risk Prediction (ML)** | Early stroke risk screening on imbalanced healthcare data (5,110 rows; `LR-SMOTENC` Recall 80%) + Streamlit dashboard | Python, Scikit-Learn, SMOTE/SMOTENC, Streamlit | [View Repo](https://github.com/Arjuna401/sains-data-mini-project-kelompok-5) |
+| 📈 **PT SIDO Financial Analytics** | Financial performance analysis (2023–2025 Q1–Q4) & interactive Streamlit dashboard | Python, Jupyter Notebook, Streamlit | [View Repo](https://github.com/lyeiz/pt-sido-financial-analytics) |
 | 🎬 **CinemaTix** | Movie ticket booking mobile application | Flutter, Dart | [View Repo](https://github.com/Arjuna401/CinemaTix) |
 | 🏢 **ALIVARE LIVING** | Property management platform | Laravel, PHP, PostgreSQL | [View Repo](https://github.com/Brananti18/ALIVAR-LIVING) |
 | 🌐 **Personal Portfolio** | Personal developer portfolio website | HTML, CSS, JavaScript | [Live Site](https://arjuna401.github.io) / [Repo](https://github.com/Arjuna401/Arjuna401.github.io) |
@@ -108,6 +109,9 @@ $ ls ~/projects
 
 <a href="https://github.com/Arjuna401/sains-data-mini-project-kelompok-5">
   <img src="https://img.shields.io/badge/Stroke_Risk_ML-View_Repository-69E0AE?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://github.com/lyeiz/pt-sido-financial-analytics">
+  <img src="https://img.shields.io/badge/SIDO_Analytics-View_Repository-101820?style=for-the-badge&logo=github&logoColor=69E0AE"/>
 </a>
 <a href="https://github.com/Arjuna401/CinemaTix">
   <img src="https://img.shields.io/badge/CinemaTix-View_Repository-101820?style=for-the-badge&logo=github&logoColor=69E0AE"/>
