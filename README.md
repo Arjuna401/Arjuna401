@@ -101,7 +101,7 @@ $ ls ~/projects
 |---|---|---|---|
 | 🧠 **Stroke Risk Prediction (ML)** | Early stroke risk screening on imbalanced healthcare data (5,110 rows; `LR-SMOTENC` Recall 80%) + Streamlit dashboard | Python, Scikit-Learn, SMOTE/SMOTENC, Streamlit | [View Repo](https://github.com/Arjuna401/sains-data-mini-project-kelompok-5) |
 | 🎬 **CinemaTix** | Movie ticket booking mobile application | Flutter, Dart | [View Repo](https://github.com/Arjuna401/CinemaTix) |
-| 🏢 **ALIVARE LIVING** | Property management platform | Laravel, PHP, PostgreSQL | — |
+| 🏢 **ALIVARE LIVING** | Property management platform | Laravel, PHP, PostgreSQL | [View Repo](https://github.com/Brananti18/ALIVAR-LIVING) |
 | 🌐 **Personal Portfolio** | Personal developer portfolio website | HTML, CSS, JavaScript | [Live Site](https://arjuna401.github.io) / [Repo](https://github.com/Arjuna401/Arjuna401.github.io) |
 
 <div align="center">
@@ -111,6 +111,9 @@ $ ls ~/projects
 </a>
 <a href="https://github.com/Arjuna401/CinemaTix">
   <img src="https://img.shields.io/badge/CinemaTix-View_Repository-101820?style=for-the-badge&logo=github&logoColor=69E0AE"/>
+</a>
+<a href="https://github.com/Brananti18/ALIVAR-LIVING">
+  <img src="https://img.shields.io/badge/ALIVAR_LIVING-View_Repository-101820?style=for-the-badge&logo=github&logoColor=69E0AE"/>
 </a>
 <a href="https://arjuna401.github.io">
   <img src="https://img.shields.io/badge/Portfolio-Visit_Website-101820?style=for-the-badge&logo=googlechrome&logoColor=69E0AE"/>
